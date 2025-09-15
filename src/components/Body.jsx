@@ -70,7 +70,7 @@ const Body = () => {
               console.log("res.info.avgRating;;;", res.info.avgRating);
               return res.info.avgRating > 4;
             });
-            console.log("filtereList;;;", filtereList.length);
+            // console.log("filtereList;;;", filtereList.length);
             setFilteredRestuarant(filtereList);
           }}
         >
